@@ -1,0 +1,10 @@
+# dependencies
+node_modules/
+
+# misc
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+db_creation_file.sql
+
